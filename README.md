@@ -10,6 +10,14 @@
 
 A one-page A4 resume for data scientists, machine learning engineers and ML leads with several years of experience in India. A three-column stack and methods matrix sits right under the header, projects carry a metric line (accuracy, latency, lift), and each job has a models-in-production line with users, latency and business lift. Grotesque headings with a humanist body in burnt orange, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for data scientists, machine learning engineers and ML leads with several years of experience in India.
+
+## Keywords
+
+Tensor resume template, Tensor resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
